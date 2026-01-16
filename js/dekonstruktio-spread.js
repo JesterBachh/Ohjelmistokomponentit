@@ -43,7 +43,6 @@ const lisatiedot = {
 };
 
 const opiskelijaProfiili = { ...perusTiedot, ...lisatiedot, aktiivinen: true };
-aktiivinen: true;
 
 console.log("Tehtävä 4:");
 console.log(opiskelijaProfiili);
