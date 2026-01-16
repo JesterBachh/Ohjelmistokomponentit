@@ -1,3 +1,4 @@
+// Olio Tehtävä
 const opiskelija = {
   nimi: "Anthon",
   ika: 21,
